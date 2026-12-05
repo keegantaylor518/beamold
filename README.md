@@ -1,4 +1,4 @@
-# Gadgetbridge Light
+# Beam original fork
 
 This is a Light UI-focused Gadgetbridge distribution for LightOS devices. It
 keeps Gadgetbridge's device protocols and local data model while presenting a
